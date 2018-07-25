@@ -1,1 +1,1 @@
-# The Codius Wiki can be found [here](https://github.com/codius/codiusd.wiki.git).
+# The Codius Wiki can be found [here](https://github.com/codius/codius-wiki/wiki).
